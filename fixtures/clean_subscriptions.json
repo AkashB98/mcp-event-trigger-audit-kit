@@ -1,0 +1,48 @@
+{
+  "subscriptions": [
+    {
+      "action_emits": {
+        "create_summary": null
+      },
+      "action_scopes": {
+        "create_summary": [
+          "notes:read"
+        ]
+      },
+      "allowed_actions": [
+        "create_summary"
+      ],
+      "callback_url": "https://hooks.example.test/clean-notes",
+      "event_filter": {
+        "event_type": "note.created"
+      },
+      "event_source": "notes-server",
+      "scope_snapshot": [
+        "notes:read"
+      ],
+      "subscription_id": "sub-clean-notes"
+    },
+    {
+      "action_emits": {
+        "notify_owner": null
+      },
+      "action_scopes": {
+        "notify_owner": [
+          "notify:send"
+        ]
+      },
+      "allowed_actions": [
+        "notify_owner"
+      ],
+      "callback_url": "https://hooks.example.test/clean-crm",
+      "event_filter": {
+        "event_type": "ticket.created"
+      },
+      "event_source": "crm-server",
+      "scope_snapshot": [
+        "notify:send"
+      ],
+      "subscription_id": "sub-clean-crm"
+    }
+  ]
+}
