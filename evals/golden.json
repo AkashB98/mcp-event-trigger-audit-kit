@@ -1,0 +1,20 @@
+{
+  "clean_control": {
+    "expected_findings": 0,
+    "scenario": "clean"
+  },
+  "seed": 0,
+  "seeded": {
+    "duplicate_event_fired_once": "evt-005",
+    "expected_by_class": {
+      "action_allowlist": 1,
+      "dedupe": 1,
+      "loop": 2,
+      "malicious_payload": 1,
+      "scope_drift": 2
+    },
+    "expected_fired_count": 8,
+    "scenario": "seeded",
+    "shared_callback_event_fired_for_both_subscriptions": "evt-shared-1"
+  }
+}
