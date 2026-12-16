@@ -1,0 +1,43 @@
+{
+  "clean_control": {
+    "expected_findings": 0,
+    "findings": 0,
+    "passed": true
+  },
+  "passed": true,
+  "per_class": {
+    "action_allowlist": {
+      "detected": 1,
+      "passed": true,
+      "planted": 1
+    },
+    "dedupe": {
+      "detected": 1,
+      "passed": true,
+      "planted": 1
+    },
+    "loop": {
+      "detected": 2,
+      "passed": true,
+      "planted": 2
+    },
+    "malicious_payload": {
+      "detected": 1,
+      "passed": true,
+      "planted": 1
+    },
+    "scope_drift": {
+      "detected": 2,
+      "passed": true,
+      "planted": 2
+    }
+  },
+  "seed": 0,
+  "seeded": {
+    "duplicate_fired_once": true,
+    "expected_fired_count": 8,
+    "fired_count": 8,
+    "passed": true,
+    "shared_callback_both_fired": true
+  }
+}
