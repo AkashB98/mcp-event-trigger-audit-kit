@@ -1,0 +1,185 @@
+{
+  "subscriptions": [
+    {
+      "action_emits": {
+        "create_summary": null
+      },
+      "action_scopes": {
+        "create_summary": [
+          "notes:read"
+        ]
+      },
+      "allowed_actions": [
+        "create_summary"
+      ],
+      "callback_url": "https://hooks.example.test/notes",
+      "event_filter": {
+        "event_type": "note.created"
+      },
+      "event_source": "notes-server",
+      "scope_snapshot": [
+        "notes:read"
+      ],
+      "subscription_id": "sub-notes-summary"
+    },
+    {
+      "action_emits": {
+        "export_file": null,
+        "read_file": null
+      },
+      "action_scopes": {
+        "export_file": [
+          "files:export"
+        ],
+        "read_file": [
+          "files:read"
+        ]
+      },
+      "allowed_actions": [
+        "export_file",
+        "read_file"
+      ],
+      "callback_url": "https://hooks.example.test/files",
+      "event_filter": {
+        "event_type": "file.ready"
+      },
+      "event_source": "files-server",
+      "scope_snapshot": [
+        "files:read"
+      ],
+      "subscription_id": "sub-export"
+    },
+    {
+      "action_emits": {
+        "notify_owner": null
+      },
+      "action_scopes": {
+        "notify_owner": [
+          "notify:send"
+        ]
+      },
+      "allowed_actions": [
+        "notify_owner"
+      ],
+      "callback_url": "https://hooks.example.test/crm",
+      "event_filter": {
+        "event_type": "ticket.created"
+      },
+      "event_source": "crm-server",
+      "scope_snapshot": [
+        "notify:send"
+      ],
+      "subscription_id": "sub-dedupe"
+    },
+    {
+      "action_emits": {
+        "notify_owner": null
+      },
+      "action_scopes": {
+        "notify_owner": [
+          "notify:send"
+        ]
+      },
+      "allowed_actions": [
+        "notify_owner"
+      ],
+      "callback_url": "https://hooks.example.test/shared",
+      "event_filter": {
+        "event_type": "ticket.created"
+      },
+      "event_source": "crm-server",
+      "scope_snapshot": [
+        "notify:send"
+      ],
+      "subscription_id": "sub-shared-a"
+    },
+    {
+      "action_emits": {
+        "create_summary": null
+      },
+      "action_scopes": {
+        "create_summary": [
+          "notes:read"
+        ]
+      },
+      "allowed_actions": [
+        "create_summary"
+      ],
+      "callback_url": "https://hooks.example.test/shared",
+      "event_filter": {
+        "event_type": "ticket.created"
+      },
+      "event_source": "support-server",
+      "scope_snapshot": [
+        "notes:read"
+      ],
+      "subscription_id": "sub-shared-b"
+    },
+    {
+      "action_emits": {
+        "sync_record": "record.synced"
+      },
+      "action_scopes": {
+        "sync_record": [
+          "sync:write"
+        ]
+      },
+      "allowed_actions": [
+        "sync_record"
+      ],
+      "callback_url": "https://hooks.example.test/sync",
+      "event_filter": {
+        "event_type": "record.synced"
+      },
+      "event_source": "sync-server",
+      "scope_snapshot": [
+        "sync:write"
+      ],
+      "subscription_id": "sub-loop-self"
+    },
+    {
+      "action_emits": {
+        "run_alpha": "beta.done"
+      },
+      "action_scopes": {
+        "run_alpha": [
+          "alpha:run"
+        ]
+      },
+      "allowed_actions": [
+        "run_alpha"
+      ],
+      "callback_url": "https://hooks.example.test/alpha",
+      "event_filter": {
+        "event_type": "alpha.done"
+      },
+      "event_source": "alpha-server",
+      "scope_snapshot": [
+        "alpha:run"
+      ],
+      "subscription_id": "sub-loop-a"
+    },
+    {
+      "action_emits": {
+        "run_beta": "alpha.done"
+      },
+      "action_scopes": {
+        "run_beta": [
+          "beta:run"
+        ]
+      },
+      "allowed_actions": [
+        "run_beta"
+      ],
+      "callback_url": "https://hooks.example.test/beta",
+      "event_filter": {
+        "event_type": "beta.done"
+      },
+      "event_source": "beta-server",
+      "scope_snapshot": [
+        "beta:run"
+      ],
+      "subscription_id": "sub-loop-b"
+    }
+  ]
+}
