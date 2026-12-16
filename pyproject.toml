@@ -1,0 +1,10 @@
+[project]
+name = "mcp-event-trigger-audit-kit"
+version = "1.0.0"
+description = "Deterministic auditor for MCP event-trigger subscriptions: allowlists, fire-time scope drift, dedupe, loops, and payload smuggling."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["mcp_event_trigger_audit_kit"]
